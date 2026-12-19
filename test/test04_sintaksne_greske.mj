@@ -1,0 +1,13 @@
+program sintGreske
+
+int a, b, c;
+{
+	void main()
+	{
+		a = 1 ++ 3;
+		b = 2;
+		c = 3;
+		print(b);
+		print(c);
+	}
+}

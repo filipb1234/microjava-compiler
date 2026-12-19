@@ -1,0 +1,27 @@
+program findanyTest
+
+int niz[];
+bool ima;
+char slova[];
+bool imaSlovo;
+{
+	void main()
+		int i;
+	{
+		niz = new int[5];
+		niz[0] = 10; niz[1] = 20; niz[2] = 30; niz[3] = 40; niz[4] = 50;
+
+		ima = niz.findAny(30);
+		if(ima) print(1); else print(0);
+
+		ima = niz.findAny(99);
+		if(ima) print(1); else print(0);
+
+		slova = new char[3];
+		slova[0] = 'a'; slova[1] = 'b'; slova[2] = 'c';
+		imaSlovo = slova.findAny('b');
+		if(imaSlovo) print(1); else print(0);
+		imaSlovo = slova.findAny('z');
+		if(imaSlovo) print(1); else print(0);
+	}
+}

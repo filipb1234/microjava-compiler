@@ -1,0 +1,238 @@
+INFO  13:26:43,438 - Compiling source file: /home/claude/old/MJCompiler/test/program.mj
+INFO  13:26:43,473 - #2 program
+INFO  13:26:43,473 - #46 semGreske
+INFO  13:26:43,473 - #46 int
+INFO  13:26:43,474 - #46 a
+INFO  13:26:43,475 - #6 ;
+INFO  13:26:43,475 - #46 int
+INFO  13:26:43,475 - #46 a
+INFO  13:26:43,475 - #6 ;
+INFO  13:26:43,475 - #46 bool
+INFO  13:26:43,475 - #46 b
+INFO  13:26:43,475 - #6 ;
+INFO  13:26:43,475 - #3 {
+INFO  13:26:43,475 - #11 void
+INFO  13:26:43,476 - #46 main
+INFO  13:26:43,476 - #12 (
+INFO  13:26:43,476 - #13 )
+INFO  13:26:43,476 - #3 {
+INFO  13:26:43,476 - #46 a
+INFO  13:26:43,476 - #7 =
+INFO  13:26:43,476 - #48 1
+INFO  13:26:43,476 - #6 ;
+INFO  13:26:43,477 - #46 b
+INFO  13:26:43,477 - #7 =
+INFO  13:26:43,477 - #46 nepostojeci
+INFO  13:26:43,477 - #6 ;
+INFO  13:26:43,477 - #32 print
+INFO  13:26:43,477 - #12 (
+INFO  13:26:43,477 - #46 b
+INFO  13:26:43,477 - #13 )
+INFO  13:26:43,478 - #6 ;
+INFO  13:26:43,478 - #46 nedefinisana
+INFO  13:26:43,484 - #7 =
+INFO  13:26:43,484 - #47 5
+INFO  13:26:43,484 - #6 ;
+INFO  13:26:43,484 - #4 }
+INFO  13:26:43,484 - #4 }
+INFO  13:26:43,494 - Program(
+  ProgramName(
+   semGreske
+  ) [ProgramName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_var(
+        ConVarDecList_e(
+        ) [ConVarDecList_e]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           a
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [ConVarDecList_var]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDecl_var(
+         a
+        ) [VarDecl_var]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclList]
+    ) [ConVarDecList_var]
+    VarDeclList(
+      Type(
+       bool
+      ) [Type]
+      VarDecl_var(
+       b
+      ) [VarDecl_var]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarDecList_var]
+  MethodDeclList_rec(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodReturnAndName_void(
+       main
+      ) [MethodReturnAndName_void]
+      FormParList_e(
+      ) [FormParList_e]
+      VarDeclListMet_e(
+      ) [VarDeclListMet_e]
+      StatementList_rec(
+        StatementList_rec(
+          StatementList_rec(
+            StatementList_rec(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_ss(
+                SingleStatement_ds(
+                  DesignatorStatement_assign(
+                    Designator_var(
+                     a
+                    ) [Designator_var]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_arithmetic(
+                      ArithmeticExpr(
+                        AddopTermList_term(
+                          Term(
+                            FactorListMul_factor(
+                              Factor_pos(
+                                FactorSub_bool(
+                                 1
+                                ) [FactorSub_bool]
+                              ) [Factor_pos]
+                            ) [FactorListMul_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ArithmeticExpr]
+                    ) [Expr_arithmetic]
+                  ) [DesignatorStatement_assign]
+                ) [SingleStatement_ds]
+              ) [Statement_ss]
+            ) [StatementList_rec]
+            Statement_ss(
+              SingleStatement_ds(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   b
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_arithmetic(
+                    ArithmeticExpr(
+                      AddopTermList_term(
+                        Term(
+                          FactorListMul_factor(
+                            Factor_pos(
+                              FactorSub_designator(
+                                Designator_var(
+                                 nepostojeci
+                                ) [Designator_var]
+                              ) [FactorSub_designator]
+                            ) [Factor_pos]
+                          ) [FactorListMul_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [ArithmeticExpr]
+                  ) [Expr_arithmetic]
+                ) [DesignatorStatement_assign]
+              ) [SingleStatement_ds]
+            ) [Statement_ss]
+          ) [StatementList_rec]
+          Statement_ss(
+            SingleStatement_print1(
+              Expr_arithmetic(
+                ArithmeticExpr(
+                  AddopTermList_term(
+                    Term(
+                      FactorListMul_factor(
+                        Factor_pos(
+                          FactorSub_designator(
+                            Designator_var(
+                             b
+                            ) [Designator_var]
+                          ) [FactorSub_designator]
+                        ) [Factor_pos]
+                      ) [FactorListMul_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [ArithmeticExpr]
+              ) [Expr_arithmetic]
+            ) [SingleStatement_print1]
+          ) [Statement_ss]
+        ) [StatementList_rec]
+        Statement_ss(
+          SingleStatement_ds(
+            DesignatorStatement_assign(
+              Designator_var(
+               nedefinisana
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr_arithmetic(
+                ArithmeticExpr(
+                  AddopTermList_term(
+                    Term(
+                      FactorListMul_factor(
+                        Factor_pos(
+                          FactorSub_number(
+                           5
+                          ) [FactorSub_number]
+                        ) [Factor_pos]
+                      ) [FactorListMul_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [ArithmeticExpr]
+              ) [Expr_arithmetic]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_ds]
+        ) [Statement_ss]
+      ) [StatementList_rec]
+    ) [MethodDecl]
+  ) [MethodDeclList_rec]
+) [Program]
+INFO  13:26:43,495 - =====================================================================
+ERROR 13:26:43,500 - Dvostruka definicija promenljiva: a na liniji 4
+INFO  13:26:43,501 - Detektovano koriscenje simbola 'a': Var a: int, 0, 0 na liniji 9
+ERROR 13:26:43,501 - Neadekvatna dodela vrednosti u promenljivu: a na liniji 9
+INFO  13:26:43,501 - Detektovano koriscenje simbola 'b': Var b: , 1, 0 na liniji 10
+ERROR 13:26:43,501 - Pristup nedefinisanoj promenljivi: nepostojeci na liniji 10
+ERROR 13:26:43,501 - Neadekvatna dodela vrednosti u promenljivu: b na liniji 10
+INFO  13:26:43,501 - Detektovano koriscenje simbola 'b': Var b: , 1, 0 na liniji 11
+ERROR 13:26:43,501 - Pristup nedefinisanoj promenljivi: nedefinisana na liniji 12
+ERROR 13:26:43,501 - Neadekvatna dodela vrednosti u promenljivu: noObj na liniji 12
+INFO  13:26:43,501 - =====================================================================
+=====================SYMBOL TABLE DUMP=========================
+Type int: int, -1, -1 
+Type char: char, -1, -1 
+Con eol: char, 10, 0 
+Con null: Class [], 0, 0 
+Meth chr: char, 0, 1 
+   Var i: int, 0, 1 
+
+Meth ord: int, 0, 1 
+   Var ch: char, 0, 1 
+
+Meth len: int, 0, 1 
+   Var arr: Arr of notype, 0, 1 
+
+Type bool: , -1, -1 
+Prog semGreske: notype, 0, 1 
+   Var a: int, 0, 0 
+   Var b: , 1, 0 
+   Meth main: notype, 0, 0 
+
+
+
+ERROR 13:26:43,501 - Parsiranje NIJE uspesno zavrseno!

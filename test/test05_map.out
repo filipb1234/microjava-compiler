@@ -1,0 +1,735 @@
+INFO  13:26:44,238 - Compiling source file: /home/claude/old/MJCompiler/test/program.mj
+INFO  13:26:44,282 - #2 program
+INFO  13:26:44,283 - #46 mapTest
+INFO  13:26:44,283 - #46 int
+INFO  13:26:44,283 - #46 src
+INFO  13:26:44,283 - #9 [
+INFO  13:26:44,283 - #10 ]
+INFO  13:26:44,283 - #6 ;
+INFO  13:26:44,283 - #46 int
+INFO  13:26:44,284 - #46 dst
+INFO  13:26:44,284 - #9 [
+INFO  13:26:44,284 - #10 ]
+INFO  13:26:44,284 - #6 ;
+INFO  13:26:44,284 - #46 int
+INFO  13:26:44,284 - #46 factor
+INFO  13:26:44,284 - #6 ;
+INFO  13:26:44,284 - #3 {
+INFO  13:26:44,284 - #11 void
+INFO  13:26:44,285 - #46 main
+INFO  13:26:44,285 - #12 (
+INFO  13:26:44,285 - #13 )
+INFO  13:26:44,285 - #46 int
+INFO  13:26:44,285 - #46 i
+INFO  13:26:44,285 - #6 ;
+INFO  13:26:44,285 - #3 {
+INFO  13:26:44,285 - #46 src
+INFO  13:26:44,286 - #7 =
+INFO  13:26:44,286 - #37 new
+INFO  13:26:44,286 - #46 int
+INFO  13:26:44,286 - #9 [
+INFO  13:26:44,286 - #47 4
+INFO  13:26:44,286 - #10 ]
+INFO  13:26:44,287 - #6 ;
+INFO  13:26:44,287 - #46 src
+INFO  13:26:44,287 - #9 [
+INFO  13:26:44,287 - #47 0
+INFO  13:26:44,287 - #10 ]
+INFO  13:26:44,287 - #7 =
+INFO  13:26:44,287 - #47 1
+INFO  13:26:44,287 - #6 ;
+INFO  13:26:44,287 - #46 src
+INFO  13:26:44,288 - #9 [
+INFO  13:26:44,288 - #47 1
+INFO  13:26:44,288 - #10 ]
+INFO  13:26:44,291 - #7 =
+INFO  13:26:44,291 - #47 2
+INFO  13:26:44,291 - #6 ;
+INFO  13:26:44,292 - #46 src
+INFO  13:26:44,292 - #9 [
+INFO  13:26:44,292 - #47 2
+INFO  13:26:44,292 - #10 ]
+INFO  13:26:44,293 - #7 =
+INFO  13:26:44,293 - #47 3
+INFO  13:26:44,293 - #6 ;
+INFO  13:26:44,293 - #46 src
+INFO  13:26:44,294 - #9 [
+INFO  13:26:44,294 - #47 3
+INFO  13:26:44,298 - #10 ]
+INFO  13:26:44,298 - #7 =
+INFO  13:26:44,298 - #47 4
+INFO  13:26:44,298 - #6 ;
+INFO  13:26:44,298 - #46 factor
+INFO  13:26:44,298 - #7 =
+INFO  13:26:44,298 - #47 0
+INFO  13:26:44,299 - #6 ;
+INFO  13:26:44,299 - #46 dst
+INFO  13:26:44,299 - #7 =
+INFO  13:26:44,299 - #37 new
+INFO  13:26:44,299 - #46 int
+INFO  13:26:44,299 - #9 [
+INFO  13:26:44,299 - #47 4
+INFO  13:26:44,299 - #10 ]
+INFO  13:26:44,299 - #6 ;
+INFO  13:26:44,299 - #46 dst
+INFO  13:26:44,299 - #7 =
+INFO  13:26:44,299 - #46 src
+INFO  13:26:44,299 - #38 .
+INFO  13:26:44,299 - #44 map
+INFO  13:26:44,299 - #12 (
+INFO  13:26:44,299 - #46 factor
+INFO  13:26:44,299 - #45 =>
+INFO  13:26:44,300 - #46 factor
+INFO  13:26:44,300 - #18 *
+INFO  13:26:44,300 - #47 10
+INFO  13:26:44,300 - #13 )
+INFO  13:26:44,300 - #6 ;
+INFO  13:26:44,301 - #35 for
+INFO  13:26:44,301 - #12 (
+INFO  13:26:44,301 - #46 i
+INFO  13:26:44,301 - #7 =
+INFO  13:26:44,301 - #47 0
+INFO  13:26:44,301 - #6 ;
+INFO  13:26:44,301 - #46 i
+INFO  13:26:44,301 - #25 <
+INFO  13:26:44,301 - #46 dst
+INFO  13:26:44,301 - #38 .
+INFO  13:26:44,302 - #39 length
+INFO  13:26:44,302 - #6 ;
+INFO  13:26:44,306 - #46 i
+INFO  13:26:44,306 - #14 ++
+INFO  13:26:44,306 - #13 )
+INFO  13:26:44,306 - #3 {
+INFO  13:26:44,306 - #32 print
+INFO  13:26:44,306 - #12 (
+INFO  13:26:44,307 - #46 dst
+INFO  13:26:44,307 - #9 [
+INFO  13:26:44,307 - #46 i
+INFO  13:26:44,307 - #10 ]
+INFO  13:26:44,307 - #13 )
+INFO  13:26:44,308 - #6 ;
+INFO  13:26:44,308 - #32 print
+INFO  13:26:44,308 - #12 (
+INFO  13:26:44,308 - #46 eol
+INFO  13:26:44,308 - #13 )
+INFO  13:26:44,309 - #6 ;
+INFO  13:26:44,309 - #4 }
+INFO  13:26:44,311 - #4 }
+INFO  13:26:44,311 - #4 }
+INFO  13:26:44,324 - Program(
+  ProgramName(
+   mapTest
+  ) [ProgramName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_var(
+        ConVarDecList_e(
+        ) [ConVarDecList_e]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_array(
+           src
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [ConVarDecList_var]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDecl_array(
+         dst
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclList]
+    ) [ConVarDecList_var]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       factor
+      ) [VarDecl_var]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarDecList_var]
+  MethodDeclList_rec(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodReturnAndName_void(
+       main
+      ) [MethodReturnAndName_void]
+      FormParList_e(
+      ) [FormParList_e]
+      VarDeclListMet_rec(
+        VarDeclListMet_e(
+        ) [VarDeclListMet_e]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           i
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [VarDeclListMet_rec]
+      StatementList_rec(
+        StatementList_rec(
+          StatementList_rec(
+            StatementList_rec(
+              StatementList_rec(
+                StatementList_rec(
+                  StatementList_rec(
+                    StatementList_rec(
+                      StatementList_rec(
+                        StatementList_e(
+                        ) [StatementList_e]
+                        Statement_ss(
+                          SingleStatement_ds(
+                            DesignatorStatement_assign(
+                              Designator_var(
+                               src
+                              ) [Designator_var]
+                              Assignop(
+                              ) [Assignop]
+                              Expr_arithmetic(
+                                ArithmeticExpr(
+                                  AddopTermList_term(
+                                    Term(
+                                      FactorListMul_factor(
+                                        Factor_pos(
+                                          FactorSub_newarray(
+                                            Type(
+                                             int
+                                            ) [Type]
+                                            Expr_arithmetic(
+                                              ArithmeticExpr(
+                                                AddopTermList_term(
+                                                  Term(
+                                                    FactorListMul_factor(
+                                                      Factor_pos(
+                                                        FactorSub_number(
+                                                         4
+                                                        ) [FactorSub_number]
+                                                      ) [Factor_pos]
+                                                    ) [FactorListMul_factor]
+                                                  ) [Term]
+                                                ) [AddopTermList_term]
+                                              ) [ArithmeticExpr]
+                                            ) [Expr_arithmetic]
+                                          ) [FactorSub_newarray]
+                                        ) [Factor_pos]
+                                      ) [FactorListMul_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [ArithmeticExpr]
+                              ) [Expr_arithmetic]
+                            ) [DesignatorStatement_assign]
+                          ) [SingleStatement_ds]
+                        ) [Statement_ss]
+                      ) [StatementList_rec]
+                      Statement_ss(
+                        SingleStatement_ds(
+                          DesignatorStatement_assign(
+                            Designator_arr_elem(
+                              DesignatorArrayName(
+                               src
+                              ) [DesignatorArrayName]
+                              Expr_arithmetic(
+                                ArithmeticExpr(
+                                  AddopTermList_term(
+                                    Term(
+                                      FactorListMul_factor(
+                                        Factor_pos(
+                                          FactorSub_number(
+                                           0
+                                          ) [FactorSub_number]
+                                        ) [Factor_pos]
+                                      ) [FactorListMul_factor]
+                                    ) [Term]
+                                  ) [AddopTermList_term]
+                                ) [ArithmeticExpr]
+                              ) [Expr_arithmetic]
+                            ) [Designator_arr_elem]
+                            Assignop(
+                            ) [Assignop]
+                            Expr_arithmetic(
+                              ArithmeticExpr(
+                                AddopTermList_term(
+                                  Term(
+                                    FactorListMul_factor(
+                                      Factor_pos(
+                                        FactorSub_number(
+                                         1
+                                        ) [FactorSub_number]
+                                      ) [Factor_pos]
+                                    ) [FactorListMul_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [ArithmeticExpr]
+                            ) [Expr_arithmetic]
+                          ) [DesignatorStatement_assign]
+                        ) [SingleStatement_ds]
+                      ) [Statement_ss]
+                    ) [StatementList_rec]
+                    Statement_ss(
+                      SingleStatement_ds(
+                        DesignatorStatement_assign(
+                          Designator_arr_elem(
+                            DesignatorArrayName(
+                             src
+                            ) [DesignatorArrayName]
+                            Expr_arithmetic(
+                              ArithmeticExpr(
+                                AddopTermList_term(
+                                  Term(
+                                    FactorListMul_factor(
+                                      Factor_pos(
+                                        FactorSub_number(
+                                         1
+                                        ) [FactorSub_number]
+                                      ) [Factor_pos]
+                                    ) [FactorListMul_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [ArithmeticExpr]
+                            ) [Expr_arithmetic]
+                          ) [Designator_arr_elem]
+                          Assignop(
+                          ) [Assignop]
+                          Expr_arithmetic(
+                            ArithmeticExpr(
+                              AddopTermList_term(
+                                Term(
+                                  FactorListMul_factor(
+                                    Factor_pos(
+                                      FactorSub_number(
+                                       2
+                                      ) [FactorSub_number]
+                                    ) [Factor_pos]
+                                  ) [FactorListMul_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                            ) [ArithmeticExpr]
+                          ) [Expr_arithmetic]
+                        ) [DesignatorStatement_assign]
+                      ) [SingleStatement_ds]
+                    ) [Statement_ss]
+                  ) [StatementList_rec]
+                  Statement_ss(
+                    SingleStatement_ds(
+                      DesignatorStatement_assign(
+                        Designator_arr_elem(
+                          DesignatorArrayName(
+                           src
+                          ) [DesignatorArrayName]
+                          Expr_arithmetic(
+                            ArithmeticExpr(
+                              AddopTermList_term(
+                                Term(
+                                  FactorListMul_factor(
+                                    Factor_pos(
+                                      FactorSub_number(
+                                       2
+                                      ) [FactorSub_number]
+                                    ) [Factor_pos]
+                                  ) [FactorListMul_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                            ) [ArithmeticExpr]
+                          ) [Expr_arithmetic]
+                        ) [Designator_arr_elem]
+                        Assignop(
+                        ) [Assignop]
+                        Expr_arithmetic(
+                          ArithmeticExpr(
+                            AddopTermList_term(
+                              Term(
+                                FactorListMul_factor(
+                                  Factor_pos(
+                                    FactorSub_number(
+                                     3
+                                    ) [FactorSub_number]
+                                  ) [Factor_pos]
+                                ) [FactorListMul_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [ArithmeticExpr]
+                        ) [Expr_arithmetic]
+                      ) [DesignatorStatement_assign]
+                    ) [SingleStatement_ds]
+                  ) [Statement_ss]
+                ) [StatementList_rec]
+                Statement_ss(
+                  SingleStatement_ds(
+                    DesignatorStatement_assign(
+                      Designator_arr_elem(
+                        DesignatorArrayName(
+                         src
+                        ) [DesignatorArrayName]
+                        Expr_arithmetic(
+                          ArithmeticExpr(
+                            AddopTermList_term(
+                              Term(
+                                FactorListMul_factor(
+                                  Factor_pos(
+                                    FactorSub_number(
+                                     3
+                                    ) [FactorSub_number]
+                                  ) [Factor_pos]
+                                ) [FactorListMul_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [ArithmeticExpr]
+                        ) [Expr_arithmetic]
+                      ) [Designator_arr_elem]
+                      Assignop(
+                      ) [Assignop]
+                      Expr_arithmetic(
+                        ArithmeticExpr(
+                          AddopTermList_term(
+                            Term(
+                              FactorListMul_factor(
+                                Factor_pos(
+                                  FactorSub_number(
+                                   4
+                                  ) [FactorSub_number]
+                                ) [Factor_pos]
+                              ) [FactorListMul_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [ArithmeticExpr]
+                      ) [Expr_arithmetic]
+                    ) [DesignatorStatement_assign]
+                  ) [SingleStatement_ds]
+                ) [Statement_ss]
+              ) [StatementList_rec]
+              Statement_ss(
+                SingleStatement_ds(
+                  DesignatorStatement_assign(
+                    Designator_var(
+                     factor
+                    ) [Designator_var]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_arithmetic(
+                      ArithmeticExpr(
+                        AddopTermList_term(
+                          Term(
+                            FactorListMul_factor(
+                              Factor_pos(
+                                FactorSub_number(
+                                 0
+                                ) [FactorSub_number]
+                              ) [Factor_pos]
+                            ) [FactorListMul_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ArithmeticExpr]
+                    ) [Expr_arithmetic]
+                  ) [DesignatorStatement_assign]
+                ) [SingleStatement_ds]
+              ) [Statement_ss]
+            ) [StatementList_rec]
+            Statement_ss(
+              SingleStatement_ds(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   dst
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_arithmetic(
+                    ArithmeticExpr(
+                      AddopTermList_term(
+                        Term(
+                          FactorListMul_factor(
+                            Factor_pos(
+                              FactorSub_newarray(
+                                Type(
+                                 int
+                                ) [Type]
+                                Expr_arithmetic(
+                                  ArithmeticExpr(
+                                    AddopTermList_term(
+                                      Term(
+                                        FactorListMul_factor(
+                                          Factor_pos(
+                                            FactorSub_number(
+                                             4
+                                            ) [FactorSub_number]
+                                          ) [Factor_pos]
+                                        ) [FactorListMul_factor]
+                                      ) [Term]
+                                    ) [AddopTermList_term]
+                                  ) [ArithmeticExpr]
+                                ) [Expr_arithmetic]
+                              ) [FactorSub_newarray]
+                            ) [Factor_pos]
+                          ) [FactorListMul_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [ArithmeticExpr]
+                  ) [Expr_arithmetic]
+                ) [DesignatorStatement_assign]
+              ) [SingleStatement_ds]
+            ) [Statement_ss]
+          ) [StatementList_rec]
+          Statement_ss(
+            SingleStatement_ds(
+              DesignatorStatement_map(
+                Designator_var(
+                 dst
+                ) [Designator_var]
+                Assignop(
+                ) [Assignop]
+                DesignatorArrayName(
+                 src
+                ) [DesignatorArrayName]
+                MapIdent(
+                 factor
+                ) [MapIdent]
+                MapMarker(
+                ) [MapMarker]
+                Expr_arithmetic(
+                  ArithmeticExpr(
+                    AddopTermList_term(
+                      Term(
+                        FactorListMul_mul(
+                          FactorListMul_factor(
+                            Factor_pos(
+                              FactorSub_designator(
+                                Designator_var(
+                                 factor
+                                ) [Designator_var]
+                              ) [FactorSub_designator]
+                            ) [Factor_pos]
+                          ) [FactorListMul_factor]
+                          Mulop_mul(
+                          ) [Mulop_mul]
+                          Factor_pos(
+                            FactorSub_number(
+                             10
+                            ) [FactorSub_number]
+                          ) [Factor_pos]
+                        ) [FactorListMul_mul]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ArithmeticExpr]
+                ) [Expr_arithmetic]
+              ) [DesignatorStatement_map]
+            ) [SingleStatement_ds]
+          ) [Statement_ss]
+        ) [StatementList_rec]
+        Statement_ss(
+          SingleStatement_for(
+            ForNonterm(
+            ) [ForNonterm]
+            DesignatorStatementFor_desstmt(
+              DesignatorStatement_assign(
+                Designator_var(
+                 i
+                ) [Designator_var]
+                Assignop(
+                ) [Assignop]
+                Expr_arithmetic(
+                  ArithmeticExpr(
+                    AddopTermList_term(
+                      Term(
+                        FactorListMul_factor(
+                          Factor_pos(
+                            FactorSub_number(
+                             0
+                            ) [FactorSub_number]
+                          ) [Factor_pos]
+                        ) [FactorListMul_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [ArithmeticExpr]
+                ) [Expr_arithmetic]
+              ) [DesignatorStatement_assign]
+            ) [DesignatorStatementFor_desstmt]
+            ForCondMarker(
+            ) [ForCondMarker]
+            ConditionFor_yes(
+              Condition(
+                CondTermList_ct(
+                  CondTerm(
+                    CondFactList_cf(
+                      CondFact_double(
+                        ArithmeticExpr(
+                          AddopTermList_term(
+                            Term(
+                              FactorListMul_factor(
+                                Factor_pos(
+                                  FactorSub_designator(
+                                    Designator_var(
+                                     i
+                                    ) [Designator_var]
+                                  ) [FactorSub_designator]
+                                ) [Factor_pos]
+                              ) [FactorListMul_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [ArithmeticExpr]
+                        Relop_lt(
+                        ) [Relop_lt]
+                        ArithmeticExpr(
+                          AddopTermList_term(
+                            Term(
+                              FactorListMul_factor(
+                                Factor_pos(
+                                  FactorSub_designator(
+                                    Designator_length(
+                                      DesignatorArrayName(
+                                       dst
+                                      ) [DesignatorArrayName]
+                                    ) [Designator_length]
+                                  ) [FactorSub_designator]
+                                ) [Factor_pos]
+                              ) [FactorListMul_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [ArithmeticExpr]
+                      ) [CondFact_double]
+                    ) [CondFactList_cf]
+                  ) [CondTerm]
+                ) [CondTermList_ct]
+              ) [Condition]
+            ) [ConditionFor_yes]
+            DesignatorStatementFor_desstmt(
+              DesignatorStatement_inc(
+                Designator_var(
+                 i
+                ) [Designator_var]
+              ) [DesignatorStatement_inc]
+            ) [DesignatorStatementFor_desstmt]
+            ForBodyMarker(
+            ) [ForBodyMarker]
+            Statement_s(
+              Statements(
+                StatementList_rec(
+                  StatementList_rec(
+                    StatementList_e(
+                    ) [StatementList_e]
+                    Statement_ss(
+                      SingleStatement_print1(
+                        Expr_arithmetic(
+                          ArithmeticExpr(
+                            AddopTermList_term(
+                              Term(
+                                FactorListMul_factor(
+                                  Factor_pos(
+                                    FactorSub_designator(
+                                      Designator_arr_elem(
+                                        DesignatorArrayName(
+                                         dst
+                                        ) [DesignatorArrayName]
+                                        Expr_arithmetic(
+                                          ArithmeticExpr(
+                                            AddopTermList_term(
+                                              Term(
+                                                FactorListMul_factor(
+                                                  Factor_pos(
+                                                    FactorSub_designator(
+                                                      Designator_var(
+                                                       i
+                                                      ) [Designator_var]
+                                                    ) [FactorSub_designator]
+                                                  ) [Factor_pos]
+                                                ) [FactorListMul_factor]
+                                              ) [Term]
+                                            ) [AddopTermList_term]
+                                          ) [ArithmeticExpr]
+                                        ) [Expr_arithmetic]
+                                      ) [Designator_arr_elem]
+                                    ) [FactorSub_designator]
+                                  ) [Factor_pos]
+                                ) [FactorListMul_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [ArithmeticExpr]
+                        ) [Expr_arithmetic]
+                      ) [SingleStatement_print1]
+                    ) [Statement_ss]
+                  ) [StatementList_rec]
+                  Statement_ss(
+                    SingleStatement_print1(
+                      Expr_arithmetic(
+                        ArithmeticExpr(
+                          AddopTermList_term(
+                            Term(
+                              FactorListMul_factor(
+                                Factor_pos(
+                                  FactorSub_designator(
+                                    Designator_var(
+                                     eol
+                                    ) [Designator_var]
+                                  ) [FactorSub_designator]
+                                ) [Factor_pos]
+                              ) [FactorListMul_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [ArithmeticExpr]
+                      ) [Expr_arithmetic]
+                    ) [SingleStatement_print1]
+                  ) [Statement_ss]
+                ) [StatementList_rec]
+              ) [Statements]
+            ) [Statement_s]
+          ) [SingleStatement_for]
+        ) [Statement_ss]
+      ) [StatementList_rec]
+    ) [MethodDecl]
+  ) [MethodDeclList_rec]
+) [Program]
+INFO  13:26:44,330 - =====================================================================
+INFO  13:26:44,336 - Detektovano koriscenje simbola 'src': Var src: Arr of int, 0, 0 na liniji 10
+INFO  13:26:44,339 - Detektovano koriscenje simbola 'src': Var src: Arr of int, 0, 0 na liniji 11
+INFO  13:26:44,339 - Detektovano koriscenje simbola 'src': Var src: Arr of int, 0, 0 na liniji 11
+INFO  13:26:44,339 - Detektovano koriscenje simbola 'src': Var src: Arr of int, 0, 0 na liniji 11
+INFO  13:26:44,339 - Detektovano koriscenje simbola 'src': Var src: Arr of int, 0, 0 na liniji 11
+INFO  13:26:44,341 - Detektovano koriscenje simbola 'factor': Var factor: int, 2, 0 na liniji 12
+INFO  13:26:44,341 - Detektovano koriscenje simbola 'dst': Var dst: Arr of int, 1, 0 na liniji 14
+INFO  13:26:44,341 - Detektovano koriscenje simbola 'dst': Var dst: Arr of int, 1, 0 na liniji 15
+INFO  13:26:44,341 - Detektovano koriscenje simbola 'factor': Var factor: int, 2, 0 na liniji 15
+INFO  13:26:44,342 - Detektovano koriscenje simbola 'i': Var i: int, 0, 1 na liniji 17
+INFO  13:26:44,342 - Detektovano koriscenje simbola 'i': Var i: int, 0, 1 na liniji 17
+INFO  13:26:44,342 - Detektovano koriscenje simbola 'i': Var i: int, 0, 1 na liniji 17
+INFO  13:26:44,342 - Detektovano koriscenje simbola 'i': Var i: int, 0, 1 na liniji 18
+INFO  13:26:44,342 - Detektovano koriscenje simbola 'dst': Var dst: Arr of int, 1, 0 na liniji 18
+INFO  13:26:44,342 - Detektovano koriscenje simbola 'eol': Con eol: char, 10, 0 na liniji 19
+INFO  13:26:44,343 - =====================================================================
+=====================SYMBOL TABLE DUMP=========================
+Type int: int, -1, -1 
+Type char: char, -1, -1 
+Con eol: char, 10, 0 
+Con null: Class [], 0, 0 
+Meth chr: char, 0, 1 
+   Var i: int, 0, 1 
+
+Meth ord: int, 0, 1 
+   Var ch: char, 0, 1 
+
+Meth len: int, 0, 1 
+   Var arr: Arr of notype, 0, 1 
+
+Type bool: , -1, -1 
+Prog mapTest: notype, 0, 1 
+   Var src: Arr of int, 0, 0 
+   Var dst: Arr of int, 1, 0 
+   Var factor: int, 2, 0 
+   Meth main: notype, 0, 0 
+      Var i: int, 0, 1 
+
+
+
+INFO  13:26:44,345 - Generisanje uspesno zavrseno!

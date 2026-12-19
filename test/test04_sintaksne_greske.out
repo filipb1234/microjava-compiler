@@ -1,0 +1,229 @@
+INFO  13:26:43,833 - Compiling source file: /home/claude/old/MJCompiler/test/program.mj
+INFO  13:26:43,865 - #2 program
+INFO  13:26:43,865 - #46 sintGreske
+INFO  13:26:43,865 - #46 int
+INFO  13:26:43,866 - #46 a
+INFO  13:26:43,870 - #8 ,
+INFO  13:26:43,870 - #46 b
+INFO  13:26:43,871 - #8 ,
+INFO  13:26:43,871 - #46 c
+INFO  13:26:43,871 - #6 ;
+INFO  13:26:43,871 - #3 {
+INFO  13:26:43,871 - #11 void
+INFO  13:26:43,871 - #46 main
+INFO  13:26:43,871 - #12 (
+INFO  13:26:43,871 - #13 )
+INFO  13:26:43,872 - #3 {
+INFO  13:26:43,872 - #46 a
+INFO  13:26:43,872 - #7 =
+INFO  13:26:43,874 - #47 1
+INFO  13:26:43,874 - #14 ++
+ERROR 13:26:43,875 - 
+Sintaksna greska na liniji 7
+INFO  13:26:43,875 - #47 3
+INFO  13:26:43,875 - #6 ;
+INFO  13:26:43,875 - #46 b
+INFO  13:26:43,876 - #7 =
+INFO  13:26:43,876 - #47 2
+ERROR 13:26:43,880 - Oporavak od greske u DS. Linija: 1
+INFO  13:26:43,881 - #6 ;
+INFO  13:26:43,881 - #46 c
+INFO  13:26:43,881 - #7 =
+INFO  13:26:43,881 - #47 3
+INFO  13:26:43,881 - #6 ;
+INFO  13:26:43,881 - #32 print
+INFO  13:26:43,881 - #12 (
+INFO  13:26:43,881 - #46 b
+INFO  13:26:43,882 - #13 )
+INFO  13:26:43,882 - #6 ;
+INFO  13:26:43,882 - #32 print
+INFO  13:26:43,882 - #12 (
+INFO  13:26:43,882 - #46 c
+INFO  13:26:43,882 - #13 )
+INFO  13:26:43,882 - #6 ;
+INFO  13:26:43,884 - #4 }
+INFO  13:26:43,885 - #4 }
+INFO  13:26:43,894 - Program(
+  ProgramName(
+   sintGreske
+  ) [ProgramName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       a
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_var(
+         b
+        ) [VarDecl_var]
+        VarDeclMore_comma(
+          VarDecl_var(
+           c
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclMore_comma]
+      ) [VarDeclMore_comma]
+    ) [VarDeclList]
+  ) [ConVarDecList_var]
+  MethodDeclList_rec(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodReturnAndName_void(
+       main
+      ) [MethodReturnAndName_void]
+      FormParList_e(
+      ) [FormParList_e]
+      VarDeclListMet_e(
+      ) [VarDeclListMet_e]
+      StatementList_rec(
+        StatementList_rec(
+          StatementList_rec(
+            StatementList_rec(
+              StatementList_rec(
+                StatementList_e(
+                ) [StatementList_e]
+                Statement_ss(
+                  SingleStatement_ds(
+                    DesignatorStatement_error(
+                    ) [DesignatorStatement_error]
+                  ) [SingleStatement_ds]
+                ) [Statement_ss]
+              ) [StatementList_rec]
+              Statement_ss(
+                SingleStatement_ds(
+                  DesignatorStatement_assign(
+                    Designator_var(
+                     b
+                    ) [Designator_var]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_arithmetic(
+                      ArithmeticExpr(
+                        AddopTermList_term(
+                          Term(
+                            FactorListMul_factor(
+                              Factor_pos(
+                                FactorSub_number(
+                                 2
+                                ) [FactorSub_number]
+                              ) [Factor_pos]
+                            ) [FactorListMul_factor]
+                          ) [Term]
+                        ) [AddopTermList_term]
+                      ) [ArithmeticExpr]
+                    ) [Expr_arithmetic]
+                  ) [DesignatorStatement_assign]
+                ) [SingleStatement_ds]
+              ) [Statement_ss]
+            ) [StatementList_rec]
+            Statement_ss(
+              SingleStatement_ds(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   c
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_arithmetic(
+                    ArithmeticExpr(
+                      AddopTermList_term(
+                        Term(
+                          FactorListMul_factor(
+                            Factor_pos(
+                              FactorSub_number(
+                               3
+                              ) [FactorSub_number]
+                            ) [Factor_pos]
+                          ) [FactorListMul_factor]
+                        ) [Term]
+                      ) [AddopTermList_term]
+                    ) [ArithmeticExpr]
+                  ) [Expr_arithmetic]
+                ) [DesignatorStatement_assign]
+              ) [SingleStatement_ds]
+            ) [Statement_ss]
+          ) [StatementList_rec]
+          Statement_ss(
+            SingleStatement_print1(
+              Expr_arithmetic(
+                ArithmeticExpr(
+                  AddopTermList_term(
+                    Term(
+                      FactorListMul_factor(
+                        Factor_pos(
+                          FactorSub_designator(
+                            Designator_var(
+                             b
+                            ) [Designator_var]
+                          ) [FactorSub_designator]
+                        ) [Factor_pos]
+                      ) [FactorListMul_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [ArithmeticExpr]
+              ) [Expr_arithmetic]
+            ) [SingleStatement_print1]
+          ) [Statement_ss]
+        ) [StatementList_rec]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr_arithmetic(
+              ArithmeticExpr(
+                AddopTermList_term(
+                  Term(
+                    FactorListMul_factor(
+                      Factor_pos(
+                        FactorSub_designator(
+                          Designator_var(
+                           c
+                          ) [Designator_var]
+                        ) [FactorSub_designator]
+                      ) [Factor_pos]
+                    ) [FactorListMul_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [ArithmeticExpr]
+            ) [Expr_arithmetic]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_rec]
+    ) [MethodDecl]
+  ) [MethodDeclList_rec]
+) [Program]
+INFO  13:26:43,894 - =====================================================================
+INFO  13:26:43,901 - Detektovano koriscenje simbola 'b': Var b: int, 1, 0 na liniji 8
+INFO  13:26:43,902 - Detektovano koriscenje simbola 'c': Var c: int, 2, 0 na liniji 9
+INFO  13:26:43,902 - Detektovano koriscenje simbola 'b': Var b: int, 1, 0 na liniji 10
+INFO  13:26:43,902 - Detektovano koriscenje simbola 'c': Var c: int, 2, 0 na liniji 11
+INFO  13:26:43,902 - =====================================================================
+=====================SYMBOL TABLE DUMP=========================
+Type int: int, -1, -1 
+Type char: char, -1, -1 
+Con eol: char, 10, 0 
+Con null: Class [], 0, 0 
+Meth chr: char, 0, 1 
+   Var i: int, 0, 1 
+
+Meth ord: int, 0, 1 
+   Var ch: char, 0, 1 
+
+Meth len: int, 0, 1 
+   Var arr: Arr of notype, 0, 1 
+
+Type bool: , -1, -1 
+Prog sintGreske: notype, 0, 1 
+   Var a: int, 0, 0 
+   Var b: int, 1, 0 
+   Var c: int, 2, 0 
+   Meth main: notype, 0, 0 
+
+
+
+ERROR 13:26:43,903 - Parsiranje NIJE uspesno zavrseno!

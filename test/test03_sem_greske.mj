@@ -1,0 +1,14 @@
+program semGreske
+
+int a;
+int a;
+bool b;
+{
+	void main()
+	{
+		a = true;
+		b = nepostojeci;
+		print(b);
+		nedefinisana = 5;
+	}
+}
